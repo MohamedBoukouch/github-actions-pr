@@ -11,4 +11,9 @@ public class HelloController {
         return "Hello GitHub Actions!";
     }
 
+    @GetMapping("/about")
+    public String about() {
+        return "Learning GitHub Actions with Spring Boot!";
+    }
+
 }
